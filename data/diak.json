@@ -1,0 +1,2577 @@
+[
+{
+"sourceId": 1,
+"nev": "Pék Roland",
+"osztaly": "12/B",
+"fiu": true
+},
+{
+"sourceId": 2,
+"nev": "Illin Zita",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 3,
+"nev": "Ördögh Dániel",
+"osztaly": "12/B",
+"fiu": true
+},
+{
+"sourceId": 4,
+"nev": "Barta Ildikó",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 5,
+"nev": "Simony Kata",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 6,
+"nev": "Csepreg Natália",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 7,
+"nev": "Nagy Petra",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 8,
+"nev": "Vörös Dóra",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 9,
+"nev": "Varga Boldizsár",
+"osztaly": "12/C",
+"fiu": true
+},
+{
+"sourceId": 10,
+"nev": "Szilágyi Réka",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 11,
+"nev": "Helle Ágnes",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 12,
+"nev": "Gyömbér Anna",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 13,
+"nev": "Farkas Dária",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 14,
+"nev": "Barta Zsuzsanna",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 15,
+"nev": "Schiss Bence",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 16,
+"nev": "Szabó Attila",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 17,
+"nev": "Nagy Dorottya",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 18,
+"nev": "Lengyel Lilla",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 19,
+"nev": "Csiszár Nikolett",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 20,
+"nev": "Kond Lili",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 21,
+"nev": "Fehér Orsolya",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 22,
+"nev": "Haskó Fanni",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 23,
+"nev": "Sós Gábor",
+"osztaly": "12/C",
+"fiu": true
+},
+{
+"sourceId": 24,
+"nev": "Kondász Ferenc",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 25,
+"nev": "Magyari Tekla",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 26,
+"nev": "Nagy Enikő",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 27,
+"nev": "Kónya Barbara",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 28,
+"nev": "Kollár Zóra",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 29,
+"nev": "Petrás Lili",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 30,
+"nev": "Lucza Kata",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 31,
+"nev": "Szabad Eta",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 32,
+"nev": "Iványi Gréta",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 33,
+"nev": "Ráskai Kata",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 34,
+"nev": "Toldi Viktória",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 35,
+"nev": "Török Róbert",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 36,
+"nev": "Oláh Soma",
+"osztaly": "12/B",
+"fiu": true
+},
+{
+"sourceId": 37,
+"nev": "Pintér Tímea",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 38,
+"nev": "Kasznár Henrietta",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 39,
+"nev": "Bodó Bence",
+"osztaly": "12/B",
+"fiu": true
+},
+{
+"sourceId": 40,
+"nev": "Ádám Bella",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 41,
+"nev": "Hegyközi Martin",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 42,
+"nev": "Kiss Dorina",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 43,
+"nev": "Háló Ildikó",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 44,
+"nev": "Ficzak Lili",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 45,
+"nev": "Juhász Viktor",
+"osztaly": "12/B",
+"fiu": true
+},
+{
+"sourceId": 46,
+"nev": "Dombovári Anna",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 47,
+"nev": "Marosi Mercédesz",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 48,
+"nev": "Bozóki Gábor",
+"osztaly": "12/B",
+"fiu": true
+},
+{
+"sourceId": 49,
+"nev": "Szabó Lilla",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 50,
+"nev": "Csank János",
+"osztaly": "12/C",
+"fiu": true
+},
+{
+"sourceId": 51,
+"nev": "Kárpáti Ádám",
+"osztaly": "12/C",
+"fiu": true
+},
+{
+"sourceId": 52,
+"nev": "Peregi Petra",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 53,
+"nev": "Sebők Dániel",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 54,
+"nev": "Balassa Viktor",
+"osztaly": "12/C",
+"fiu": true
+},
+{
+"sourceId": 55,
+"nev": "Kovács Anett",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 56,
+"nev": "Papp Viola",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 57,
+"nev": "Lehóczky Nanetta",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 58,
+"nev": "Gajda Blanka",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 59,
+"nev": "Buzás Fabióla",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 60,
+"nev": "Takács Márkó",
+"osztaly": "12/C",
+"fiu": true
+},
+{
+"sourceId": 61,
+"nev": "Varga Mónika",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 62,
+"nev": "Papp Evelin",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 63,
+"nev": "Kovács Alexandra",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 64,
+"nev": "Árpás Soma",
+"osztaly": "12/C",
+"fiu": true
+},
+{
+"sourceId": 65,
+"nev": "Erdélyi Réka",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 66,
+"nev": "Kahi Zsanett",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 67,
+"nev": "Betyák Éva",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 68,
+"nev": "Bozó Noémi",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 69,
+"nev": "Kerényi Zsuzsanna",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 70,
+"nev": "István Luca",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 71,
+"nev": "Rideg Emília",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 72,
+"nev": "Szurovecz Nóra",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 73,
+"nev": "Józsa Sára",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 74,
+"nev": "Thury Lilla",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 75,
+"nev": "Hajdú Zília",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 76,
+"nev": "Kertész Bence",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 77,
+"nev": "Bánfi Bernadett",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 78,
+"nev": "Ormódi Viktor",
+"osztaly": "12/B",
+"fiu": true
+},
+{
+"sourceId": 79,
+"nev": "Szolnoki Martin",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 80,
+"nev": "Szabó Vivien",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 81,
+"nev": "Böröcz Mónika",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 82,
+"nev": "Gyémánt Péter",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 83,
+"nev": "Halász Anett",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 84,
+"nev": "Lengyel Dóra",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 85,
+"nev": "Czirok Anna",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 86,
+"nev": "Kovács Norbert",
+"osztaly": "12/B",
+"fiu": true
+},
+{
+"sourceId": 87,
+"nev": "Borbás Géza",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 88,
+"nev": "Elek Miklós",
+"osztaly": "12/C",
+"fiu": true
+},
+{
+"sourceId": 89,
+"nev": "Nagy Renáta",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 90,
+"nev": "Ádám Izolda",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 91,
+"nev": "Kis Beáta",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 92,
+"nev": "Bóna Zsuzsanna",
+"osztaly": "12/C",
+"fiu": false
+},
+{
+"sourceId": 93,
+"nev": "Kertész András",
+"osztaly": "12/C",
+"fiu": true
+},
+{
+"sourceId": 94,
+"nev": "Kimler Nikolett",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 95,
+"nev": "Molnár Ádám",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 96,
+"nev": "Bodza Tamás",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 97,
+"nev": "Fülöp Blanka",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 98,
+"nev": "Tombácz Miklós",
+"osztaly": "11/B",
+"fiu": true
+},
+{
+"sourceId": 99,
+"nev": "Kenderesi Máté",
+"osztaly": "12/B",
+"fiu": true
+},
+{
+"sourceId": 100,
+"nev": "Alföldi Annamária",
+"osztaly": "12/B",
+"fiu": false
+},
+{
+"sourceId": 101,
+"nev": "Mihalcsik Dániel",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 102,
+"nev": "Farkas Anett",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 103,
+"nev": "Takács Rebeka",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 104,
+"nev": "Lajkó Réka",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 105,
+"nev": "Guba Anna",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 106,
+"nev": "Molnár Márton",
+"osztaly": "11/A",
+"fiu": true
+},
+{
+"sourceId": 107,
+"nev": "Balogh Lili",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 108,
+"nev": "Selmeci Dóra",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 109,
+"nev": "Dancs György",
+"osztaly": "11/B",
+"fiu": true
+},
+{
+"sourceId": 110,
+"nev": "Mészáros Emese",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 111,
+"nev": "Vásárhelyi Tamás",
+"osztaly": "11/A",
+"fiu": true
+},
+{
+"sourceId": 112,
+"nev": "Gyuris Zsófia",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 113,
+"nev": "Kis Antal",
+"osztaly": "11/A",
+"fiu": true
+},
+{
+"sourceId": 114,
+"nev": "Karácsonyi Zsófia",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 115,
+"nev": "Hódi Lőrinc",
+"osztaly": "11/B",
+"fiu": true
+},
+{
+"sourceId": 116,
+"nev": "Szántó Johanna",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 117,
+"nev": "Balog Kristóf",
+"osztaly": "11/A",
+"fiu": true
+},
+{
+"sourceId": 118,
+"nev": "Firge Nóra",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 119,
+"nev": "Májer Orsolya",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 120,
+"nev": "Papp Éva",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 121,
+"nev": "Nagy Fanni",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 122,
+"nev": "Dávid Bettina",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 123,
+"nev": "Csernyik Sára",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 124,
+"nev": "Ludányi Flóra",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 125,
+"nev": "Kovács László",
+"osztaly": "11/B",
+"fiu": true
+},
+{
+"sourceId": 126,
+"nev": "Deák István",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 127,
+"nev": "Sisák Andrea",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 128,
+"nev": "Erdélyi Krisztina",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 129,
+"nev": "Schulcz Daniella",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 130,
+"nev": "Engi Zsuzsanna",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 131,
+"nev": "Koltay Emese",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 132,
+"nev": "Vári Lívia",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 133,
+"nev": "Szamosközi Gergely",
+"osztaly": "11/B",
+"fiu": true
+},
+{
+"sourceId": 134,
+"nev": "Somogyi Márk",
+"osztaly": "11/A",
+"fiu": true
+},
+{
+"sourceId": 135,
+"nev": "Bakai József",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 136,
+"nev": "Gábor Katalin",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 137,
+"nev": "Jónás Ágota",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 138,
+"nev": "Barta Tamás",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 139,
+"nev": "Juhász Ákos",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 140,
+"nev": "Szántó Kornélia",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 141,
+"nev": "Petrik Zsófia",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 142,
+"nev": "Durczás Réka",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 143,
+"nev": "Dancs Richárd",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 144,
+"nev": "Arany Péter",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 145,
+"nev": "Hart Alíz",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 146,
+"nev": "Mészáros Renáta",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 147,
+"nev": "Fröhlich Zsombor",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 148,
+"nev": "Biró Nóra",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 149,
+"nev": "Peták Helga",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 150,
+"nev": "Kerti Borbála",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 151,
+"nev": "Szántó Ákos",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 152,
+"nev": "Nyári Péter",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 153,
+"nev": "Jak Balázs",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 154,
+"nev": "Sikk Dániel",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 155,
+"nev": "Mészáros Flóra",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 156,
+"nev": "Szerencsés Zsófia",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 157,
+"nev": "Pesti Richárd",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 158,
+"nev": "Bertók Dániel",
+"osztaly": "11/A",
+"fiu": true
+},
+{
+"sourceId": 159,
+"nev": "Tomka Máté",
+"osztaly": "11/A",
+"fiu": true
+},
+{
+"sourceId": 160,
+"nev": "Végh Vanessa",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 161,
+"nev": "Vass András",
+"osztaly": "11/B",
+"fiu": true
+},
+{
+"sourceId": 162,
+"nev": "Forgó Annamária",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 163,
+"nev": "Skót Tamara",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 164,
+"nev": "Bozó Dániel",
+"osztaly": "11/A",
+"fiu": true
+},
+{
+"sourceId": 165,
+"nev": "Korom Viola",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 166,
+"nev": "Kovács Dominika",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 167,
+"nev": "Farkas Máté",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 168,
+"nev": "Vezsi Attila",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 169,
+"nev": "Zsikai Krisztina",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 170,
+"nev": "Neuer Benedek",
+"osztaly": "11/B",
+"fiu": true
+},
+{
+"sourceId": 171,
+"nev": "Nagy Máté",
+"osztaly": "11/B",
+"fiu": true
+},
+{
+"sourceId": 172,
+"nev": "Farkas Stella",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 173,
+"nev": "Kristóf Réka",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 174,
+"nev": "Bodnár Kinga",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 175,
+"nev": "Patonai Dóra",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 176,
+"nev": "Font Bernadett",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 177,
+"nev": "Boldizsár Tas",
+"osztaly": "11/B",
+"fiu": true
+},
+{
+"sourceId": 178,
+"nev": "Szabó Dorottya",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 179,
+"nev": "Benkő Tünde",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 180,
+"nev": "Zsolczai Balázs",
+"osztaly": "11/A",
+"fiu": true
+},
+{
+"sourceId": 181,
+"nev": "Szepes Edit",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 182,
+"nev": "Tóth Luca",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 183,
+"nev": "Kiss Nikolett",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 184,
+"nev": "Mészáros Zsuzsanna",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 185,
+"nev": "Janka Csanád",
+"osztaly": "11/A",
+"fiu": true
+},
+{
+"sourceId": 186,
+"nev": "Csete Boglárka",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 187,
+"nev": "Rabi Szimonetta",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 188,
+"nev": "Fődi Noémi",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 189,
+"nev": "Gyulai Noémi",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 190,
+"nev": "Fodor Viktória",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 191,
+"nev": "Földesi Tamás",
+"osztaly": "11/B",
+"fiu": true
+},
+{
+"sourceId": 192,
+"nev": "Kovács Bence",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 193,
+"nev": "Siklósi Jolán",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 194,
+"nev": "Mészáros Réka",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 195,
+"nev": "Rácz Elza",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 196,
+"nev": "Horváth Viktória",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 197,
+"nev": "Lehoczky Máté",
+"osztaly": "11/B",
+"fiu": true
+},
+{
+"sourceId": 198,
+"nev": "Kovács Kata",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 199,
+"nev": "Bozsó Zsófia",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 200,
+"nev": "Jójárt Nóra",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 201,
+"nev": "Marosi Zsanett",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 202,
+"nev": "Bajus Fruzsina",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 203,
+"nev": "Ördög Lili",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 204,
+"nev": "Alsó Dóra",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 205,
+"nev": "Honti Viktória",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 206,
+"nev": "Matuska Zita",
+"osztaly": "11/C",
+"fiu": false
+},
+{
+"sourceId": 207,
+"nev": "Bóka Nátán",
+"osztaly": "11/B",
+"fiu": true
+},
+{
+"sourceId": 208,
+"nev": "Seprenyi Lajos",
+"osztaly": "11/A",
+"fiu": true
+},
+{
+"sourceId": 209,
+"nev": "Derék Ágnes",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 210,
+"nev": "Pálfi Henrietta",
+"osztaly": "11/A",
+"fiu": false
+},
+{
+"sourceId": 211,
+"nev": "Urbán Csenge",
+"osztaly": "11/B",
+"fiu": false
+},
+{
+"sourceId": 212,
+"nev": "Erdélyi Kristóf",
+"osztaly": "12/A",
+"fiu": true
+},
+{
+"sourceId": 213,
+"nev": "Boros János",
+"osztaly": "10/C",
+"fiu": true
+},
+{
+"sourceId": 214,
+"nev": "Motyovszki Márk",
+"osztaly": "10/C",
+"fiu": true
+},
+{
+"sourceId": 215,
+"nev": "Márton Hunor",
+"osztaly": "10/C",
+"fiu": true
+},
+{
+"sourceId": 216,
+"nev": "Belső Regina",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 217,
+"nev": "Veres Zsófia",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 218,
+"nev": "Mari Éva",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 219,
+"nev": "Kovalcsik Evelin",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 220,
+"nev": "Tari Zsófia",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 221,
+"nev": "Mészáros Réka",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 222,
+"nev": "Igaz Dóra",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 223,
+"nev": "Molnár Zsombor",
+"osztaly": "10/C",
+"fiu": true
+},
+{
+"sourceId": 224,
+"nev": "Váczi Levente",
+"osztaly": "10/B",
+"fiu": true
+},
+{
+"sourceId": 225,
+"nev": "Farkas Sára",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 226,
+"nev": "Szalai Máté",
+"osztaly": "10/B",
+"fiu": true
+},
+{
+"sourceId": 227,
+"nev": "Varga Kristóf",
+"osztaly": "10/B",
+"fiu": true
+},
+{
+"sourceId": 228,
+"nev": "Deme Krisztina",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 229,
+"nev": "Jabb Anna",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 230,
+"nev": "Ábrahám Katalin",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 231,
+"nev": "Dani Georgina",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 232,
+"nev": "Molnár Enikõ",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 233,
+"nev": "Árva Ákos",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 234,
+"nev": "Scmok Georgina",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 235,
+"nev": "Nyíl Zsófia",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 236,
+"nev": "Demke Lili",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 237,
+"nev": "Sári Zsófia",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 238,
+"nev": "Seres Lilla",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 239,
+"nev": "Vass Flóra",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 240,
+"nev": "Kocsis Szabrina",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 241,
+"nev": "Macsák Nóra",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 242,
+"nev": "Sipos Erik",
+"osztaly": "10/C",
+"fiu": true
+},
+{
+"sourceId": 243,
+"nev": "Gyebrovszki Csilla",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 244,
+"nev": "Mészáros Kata",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 245,
+"nev": "Sáringer Lilla",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 246,
+"nev": "Kiss Dóra",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 247,
+"nev": "Tóth Barbara",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 248,
+"nev": "Keleti Hanna",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 249,
+"nev": "Lehotai Anna",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 250,
+"nev": "Sári Péter",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 251,
+"nev": "Péter Gábor",
+"osztaly": "10/C",
+"fiu": true
+},
+{
+"sourceId": 252,
+"nev": "Csala Ádám",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 253,
+"nev": "Nyilas Ákos",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 254,
+"nev": "Meleg Dániel",
+"osztaly": "10/C",
+"fiu": true
+},
+{
+"sourceId": 255,
+"nev": "Kardos Éva",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 256,
+"nev": "Király Petra",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 257,
+"nev": "Werth Eszter",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 258,
+"nev": "Hideg Lili",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 259,
+"nev": "Bodor Borbála",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 260,
+"nev": "Kallai Kata",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 261,
+"nev": "Török Anett",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 262,
+"nev": "Pusztai Bálint",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 263,
+"nev": "Kispál Péter",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 264,
+"nev": "Hegedűs Zsófia",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 265,
+"nev": "Tamáska Lilla",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 266,
+"nev": "Zsikó Veronika",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 267,
+"nev": "Kampós Eszter",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 268,
+"nev": "Kincses Noémi",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 269,
+"nev": "Csonka József",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 270,
+"nev": "Grosz Kata",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 271,
+"nev": "Hóka Ágnes",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 272,
+"nev": "Rozmár Eszter",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 273,
+"nev": "Kasza Bence",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 274,
+"nev": "Csorba Luca",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 275,
+"nev": "Papp Sára",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 276,
+"nev": "Ilke Adél",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 277,
+"nev": "Harkály Klaudia",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 278,
+"nev": "Zombori Réka",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 279,
+"nev": "Hegedű Fanni",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 280,
+"nev": "Balogh Viola",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 281,
+"nev": "Papp Laura",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 282,
+"nev": "Fekete Réka",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 283,
+"nev": "Bárány Katalin",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 284,
+"nev": "Vörös Lívia",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 285,
+"nev": "Illés László",
+"osztaly": "10/B",
+"fiu": true
+},
+{
+"sourceId": 286,
+"nev": "Varga Melitta",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 287,
+"nev": "Fehér Krisztina",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 288,
+"nev": "Szolga Ádám",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 289,
+"nev": "Bálint Júlia",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 290,
+"nev": "Tamás Dóra",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 291,
+"nev": "Tóth Veronika",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 292,
+"nev": "Kostyál Enikő",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 293,
+"nev": "Menge Blanka",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 294,
+"nev": "Brávik Lili",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 295,
+"nev": "Gesztes Beáta",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 296,
+"nev": "Lévai Tamás",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 297,
+"nev": "Farkas Ágota",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 298,
+"nev": "Pammer Petra",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 299,
+"nev": "Juhász Anna",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 300,
+"nev": "Vincze Annabella",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 301,
+"nev": "Balogh Valentina",
+"osztaly": "10/C",
+"fiu": false
+},
+{
+"sourceId": 302,
+"nev": "Tóth László",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 303,
+"nev": "Püski Kitti",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 304,
+"nev": "Kotroczó Barnabás",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 305,
+"nev": "Boldog Dániel",
+"osztaly": "10/C",
+"fiu": true
+},
+{
+"sourceId": 306,
+"nev": "Gárgyán Patrik",
+"osztaly": "10/C",
+"fiu": true
+},
+{
+"sourceId": 307,
+"nev": "Baka Ágota",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 308,
+"nev": "Pataki Gábor",
+"osztaly": "10/B",
+"fiu": true
+},
+{
+"sourceId": 309,
+"nev": "Almási Rebeka",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 310,
+"nev": "Kiss Márton",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 311,
+"nev": "Farkas Barnabás",
+"osztaly": "10/C",
+"fiu": true
+},
+{
+"sourceId": 312,
+"nev": "Iván Gedeon",
+"osztaly": "10/B",
+"fiu": true
+},
+{
+"sourceId": 313,
+"nev": "Jánosi Zsófia",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 314,
+"nev": "Nagy Zsombor",
+"osztaly": "10/C",
+"fiu": true
+},
+{
+"sourceId": 315,
+"nev": "Silver Zoltán",
+"osztaly": "10/C",
+"fiu": true
+},
+{
+"sourceId": 316,
+"nev": "Bálint Leticia",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 317,
+"nev": "Réti Dániel",
+"osztaly": "10/A",
+"fiu": true
+},
+{
+"sourceId": 318,
+"nev": "Hódi Emese",
+"osztaly": "10/B",
+"fiu": false
+},
+{
+"sourceId": 319,
+"nev": "Csőke Alexandra",
+"osztaly": "10/A",
+"fiu": false
+},
+{
+"sourceId": 320,
+"nev": "Lengyel Trisztán",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 321,
+"nev": "Kiss Brigitta",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 322,
+"nev": "Réti Dániel",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 323,
+"nev": "Szabó Noémi",
+"osztaly": "9/B",
+"fiu": false
+},
+{
+"sourceId": 324,
+"nev": "Hajnal Fanni",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 325,
+"nev": "Bitó Bálint",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 326,
+"nev": "Heller Szabolcs",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 327,
+"nev": "Balogh Nikolett",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 328,
+"nev": "Erk Fruzsina",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 329,
+"nev": "Varga Szilvia",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 330,
+"nev": "Bajnai Krisztián",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 331,
+"nev": "Nyári Barnabás",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 332,
+"nev": "Szepesi Vivien",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 333,
+"nev": "Patyi Tamás",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 334,
+"nev": "Paja Tamás",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 335,
+"nev": "Kincses Kristóf",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 336,
+"nev": "Vass Anna",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 337,
+"nev": "Tésnyei Tamás",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 338,
+"nev": "Árpádfalvi Enikő",
+"osztaly": "9/B",
+"fiu": false
+},
+{
+"sourceId": 339,
+"nev": "Tóth Ákos",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 340,
+"nev": "Kertész Szilvia",
+"osztaly": "9/B",
+"fiu": false
+},
+{
+"sourceId": 341,
+"nev": "Meller Gabriella",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 342,
+"nev": "Csuka Beáta",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 343,
+"nev": "Hegedűs Zénó",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 344,
+"nev": "Kovács Szilárd",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 345,
+"nev": "Szovics Dóra",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 346,
+"nev": "Sümegi Zsanett",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 347,
+"nev": "Lukács Tamás",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 348,
+"nev": "Gárgyán Rita",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 349,
+"nev": "Szirovicza Bernadett",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 350,
+"nev": "Halk János",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 351,
+"nev": "Borda Tibor",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 352,
+"nev": "Hal Bettina",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 353,
+"nev": "Kun Dániel",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 354,
+"nev": "Pless Gergő",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 355,
+"nev": "Moldován Tamás",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 356,
+"nev": "Pop Ramóna",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 357,
+"nev": "Horváth Lili",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 358,
+"nev": "Móricz Rea",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 359,
+"nev": "Jenei Dániel",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 360,
+"nev": "Vlocskó Gábor",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 361,
+"nev": "Szűcs Péter",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 362,
+"nev": "Dömötör Enikő",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 363,
+"nev": "Pásztor Nándor",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 364,
+"nev": "Elek Vivien",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 365,
+"nev": "Nagy Balázs",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 366,
+"nev": "Jenke Adrienn",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 367,
+"nev": "Lehoczki Réka",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 368,
+"nev": "Binszki Zoé",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 369,
+"nev": "Kamarás Attila",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 370,
+"nev": "Mezőlaki Bendegúz",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 371,
+"nev": "Gyapjas László",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 372,
+"nev": "Máté Martin",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 373,
+"nev": "Kerekes Patrícia",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 374,
+"nev": "Kónya Patrik",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 375,
+"nev": "Csáki Márton",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 376,
+"nev": "Gecse Dóra",
+"osztaly": "9/B",
+"fiu": false
+},
+{
+"sourceId": 377,
+"nev": "Molnár Tünde",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 378,
+"nev": "Rabi Máté",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 379,
+"nev": "Garai Adél",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 380,
+"nev": "Rádi Bianka",
+"osztaly": "9/B",
+"fiu": false
+},
+{
+"sourceId": 381,
+"nev": "Pannonhalmi Martin",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 382,
+"nev": "Kása Lilla",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 383,
+"nev": "Varga Zsolt",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 384,
+"nev": "Szűcs Mónika",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 385,
+"nev": "Kun Tamás",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 386,
+"nev": "Szabados Balázs",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 387,
+"nev": "Szécsi Brigitta",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 388,
+"nev": "Balázs Domonkos",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 389,
+"nev": "Nagy Ákos",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 390,
+"nev": "Dóka Dóra",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 391,
+"nev": "Sisák Judit",
+"osztaly": "9/B",
+"fiu": false
+},
+{
+"sourceId": 392,
+"nev": "Takács Lilla",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 393,
+"nev": "Avas Márton",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 394,
+"nev": "Gyimóth Patrik",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 395,
+"nev": "Jónás László",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 396,
+"nev": "Bróm Bettina",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 397,
+"nev": "Gudmann Annamária",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 398,
+"nev": "Kiss Noémi",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 399,
+"nev": "Barna Zita",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 400,
+"nev": "Dorogi Emese",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 401,
+"nev": "Ajtósi Patrik",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 402,
+"nev": "Lenkei Tamás",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 403,
+"nev": "Zentay Melitta",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 404,
+"nev": "Kelemen Zsófia",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 405,
+"nev": "Szűcs Kornél",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 406,
+"nev": "Rácz Flóra",
+"osztaly": "9/B",
+"fiu": false
+},
+{
+"sourceId": 407,
+"nev": "Ódor Luca",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 408,
+"nev": "Rádi Luca",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 409,
+"nev": "Vastag Tibor",
+"osztaly": "9/C",
+"fiu": true
+},
+{
+"sourceId": 410,
+"nev": "Kisteleki Igor",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 411,
+"nev": "Antalics Dominika",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 412,
+"nev": "Horváth Ferenc",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 413,
+"nev": "Lengyel Ádám",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 414,
+"nev": "Kozma Klaudia",
+"osztaly": "9/B",
+"fiu": false
+},
+{
+"sourceId": 415,
+"nev": "Csizmadia Vivien",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 416,
+"nev": "Reszegi Béla",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 417,
+"nev": "Lénárt Sára",
+"osztaly": "9/A",
+"fiu": false
+},
+{
+"sourceId": 418,
+"nev": "Bogdándi Dávid",
+"osztaly": "9/B",
+"fiu": true
+},
+{
+"sourceId": 419,
+"nev": "Buzás György",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 420,
+"nev": "Ridegh Anna",
+"osztaly": "9/B",
+"fiu": false
+},
+{
+"sourceId": 421,
+"nev": "Koncz Béla",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 422,
+"nev": "Kolozsvári Zsófia",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 423,
+"nev": "Kiss Alexandra",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 424,
+"nev": "Juhász Anasztázia",
+"osztaly": "9/C",
+"fiu": false
+},
+{
+"sourceId": 425,
+"nev": "Molnár Alex",
+"osztaly": "9/A",
+"fiu": true
+},
+{
+"sourceId": 426,
+"nev": "Berti Gergely",
+"osztaly": "11/C",
+"fiu": true
+},
+{
+"sourceId": 427,
+"nev": "Újfalusi Zsófia",
+"osztaly": "9/B",
+"fiu": false
+},
+{
+"sourceId": 428,
+"nev": "Németh Viktória",
+"osztaly": "12/A",
+"fiu": false
+},
+{
+"sourceId": 429,
+"nev": "Vőneki Milán",
+"osztaly": "10/B",
+"fiu": true
+}
+]
+

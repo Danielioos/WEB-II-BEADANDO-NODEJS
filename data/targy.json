@@ -1,0 +1,102 @@
+[
+{
+"sourceId": 1,
+"nev": "informatika",
+"kategoria": "informatika"
+},
+{
+"sourceId": 2,
+"nev": "földünk és környezetünk",
+"kategoria": "reál"
+},
+{
+"sourceId": 3,
+"nev": "irodalom",
+"kategoria": "humán"
+},
+{
+"sourceId": 4,
+"nev": "történelem",
+"kategoria": "humán"
+},
+{
+"sourceId": 5,
+"nev": "matematika",
+"kategoria": "matematika"
+},
+{
+"sourceId": 6,
+"nev": "fizika",
+"kategoria": "reál"
+},
+{
+"sourceId": 7,
+"nev": "ének-zene",
+"kategoria": "művészeti"
+},
+{
+"sourceId": 8,
+"nev": "rajz- és vizuális kultúra",
+"kategoria": "művészeti"
+},
+{
+"sourceId": 9,
+"nev": "filozófia",
+"kategoria": "humán"
+},
+{
+"sourceId": 10,
+"nev": "biológia",
+"kategoria": "reál"
+},
+{
+"sourceId": 11,
+"nev": "kémia",
+"kategoria": "reál"
+},
+{
+"sourceId": 12,
+"nev": "angol nyelv",
+"kategoria": "nyelv"
+},
+{
+"sourceId": 13,
+"nev": "francia nyelv",
+"kategoria": "nyelv"
+},
+{
+"sourceId": 14,
+"nev": "német nyelv",
+"kategoria": "nyelv"
+},
+{
+"sourceId": 15,
+"nev": "olasz nyelv",
+"kategoria": "nyelv"
+},
+{
+"sourceId": 16,
+"nev": "orosz nyelv",
+"kategoria": "nyelv"
+},
+{
+"sourceId": 17,
+"nev": "spanyol nyelv",
+"kategoria": "nyelv"
+},
+{
+"sourceId": 18,
+"nev": "latin nyelv",
+"kategoria": "nyelv"
+},
+{
+"sourceId": 19,
+"nev": "magyar nyelv",
+"kategoria": "humán"
+},
+{
+"sourceId": 20,
+"nev": "művészetek",
+"kategoria": "művészeti"
+}
+]
