@@ -1,0 +1,60 @@
+<%- include('../partials/header', { title }) %>
+
+<div class="row justify-content-center">
+  <div class="col-lg-7">
+    <div class="section-heading mb-4">
+      <span class="eyebrow">
+        Azonosító: <%= student.sourceId %>
+      </span>
+      <h1>Diák szerkesztése</h1>
+    </div>
+
+    <% if (error) { %>
+      <div class="alert alert-danger"><%= error %></div>
+    <% } %>
+
+    <form
+      class="surface form-card"
+      method="post"
+      action="/crud/<%= student._id %>/szerkesztes"
+    >
+      <label class="form-label" for="name">Név</label>
+      <input
+        class="form-control mb-3"
+        id="name"
+        name="name"
+        required
+        minlength="2"
+        maxlength="100"
+        value="<%= student.name %>"
+      >
+
+      <label class="form-label" for="className">Osztály</label>
+      <input
+        class="form-control mb-3"
+        id="className"
+        name="className"
+        required
+        maxlength="20"
+        value="<%= student.className %>"
+      >
+
+      <label class="form-label" for="male">Nem</label>
+      <select class="form-select mb-4" id="male" name="male">
+        <option value="false" <%= student.male ? '' : 'selected' %>>
+          Lány
+        </option>
+        <option value="true" <%= student.male ? 'selected' : '' %>>
+          Fiú
+        </option>
+      </select>
+
+      <div class="d-flex gap-2">
+        <button class="btn btn-primary">Módosítások mentése</button>
+        <a class="btn btn-outline-secondary" href="/crud">Mégse</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>
