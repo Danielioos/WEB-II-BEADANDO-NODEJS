@@ -1,0 +1,78 @@
+<%- include('partials/header', { title }) %>
+
+<div class="section-heading mb-4">
+  <span class="eyebrow">Statisztikák</span>
+  <h1>Osztályzatok tantárgyanként</h1>
+  <p>
+    A diagram a napló adatbázisából összesíti a jegyek számát és átlagát.
+  </p>
+</div>
+
+<div class="surface chart-surface">
+  <canvas
+    id="gradeChart"
+    aria-label="Jegyek száma és átlaga tantárgyanként"
+  ></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+  const labels = <%- JSON.stringify(labels) %>;
+  const counts = <%- JSON.stringify(counts) %>;
+  const averages = <%- JSON.stringify(averages) %>;
+
+  new Chart(document.getElementById('gradeChart'), {
+    type: 'bar',
+
+    data: {
+      labels,
+      datasets: [
+        {
+          label: 'Jegyek száma',
+          data: counts,
+          backgroundColor: '#4a7d75',
+          borderRadius: 6,
+          yAxisID: 'y'
+        },
+        {
+          label: 'Átlag',
+          data: averages,
+          type: 'line',
+          borderColor: '#e69a57',
+          backgroundColor: '#e69a57',
+          pointRadius: 4,
+          yAxisID: 'y1'
+        }
+      ]
+    },
+
+    options: {
+      responsive: true,
+      scales: {
+        y: {
+          beginAtZero: true,
+          title: {
+            display: true,
+            text: 'Jegyek száma'
+          }
+        },
+        y1: {
+          beginAtZero: true,
+          min: 0,
+          max: 5,
+          position: 'right',
+          grid: {
+            drawOnChartArea: false
+          },
+          title: {
+            display: true,
+            text: 'Átlag'
+          }
+        }
+      }
+    }
+  });
+</script>
+
+<%- include('partials/footer') %>

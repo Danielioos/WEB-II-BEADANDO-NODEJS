@@ -1,0 +1,10 @@
+</main>
+<footer class="site-footer py-4 mt-auto">
+  <div class="container d-flex flex-column flex-md-row justify-content-between gap-3">
+    <span>Városvégi Gimnázium elektronikus naplója</span>
+    <span class="text-md-end"><% authors.forEach((author, index) => { %><%= index ? ' · ' : '' %><%= author.name %> · <%= author.neptun %><% }) %></span>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
