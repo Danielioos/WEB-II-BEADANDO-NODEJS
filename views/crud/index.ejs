@@ -1,9 +1,5 @@
 <%- include('../partials/header', { title }) %>
-
-<div
-  class="section-heading d-flex flex-column flex-md-row
-         justify-content-between align-items-md-end gap-3 mb-4"
->
+<div class="section-heading d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
   <div>
     <span class="eyebrow">Adminisztráció</span>
     <h1>Diákok kezelése</h1>
@@ -11,11 +7,10 @@
   </div>
 
   <a class="btn btn-primary" href="/crud/uj">
-    <i class="bi bi-plus-lg"></i>
-    Új diák
+    <i class="bi bi-plus-lg"></i> Új diák
   </a>
 </div>
-
+<%- include('menu') %>
 <form class="row g-2 mb-3" method="get" action="/crud">
   <div class="col-sm-9 col-md-10">
     <label class="visually-hidden" for="q">Diák keresése</label>
@@ -29,9 +24,7 @@
   </div>
 
   <div class="col-sm-3 col-md-2">
-    <button class="btn btn-outline-primary w-100">
-      Keresés
-    </button>
+    <button class="btn btn-outline-primary w-100">Keresés</button>
   </div>
 </form>
 
@@ -62,15 +55,12 @@
               >
                 Szerkesztés
               </a>
-
               <form
                 method="post"
                 action="/crud/<%= row._id %>/torol"
                 onsubmit="return confirm('Biztosan törlöd a diákot és a jegyeit?')"
               >
-                <button class="btn btn-sm btn-outline-danger">
-                  Törlés
-                </button>
+                <button class="btn btn-sm btn-outline-danger">Törlés</button>
               </form>
             </div>
           </td>
@@ -79,9 +69,7 @@
 
       <% if (!rows.length) { %>
         <tr>
-          <td colspan="5" class="text-center py-4">
-            Nincs ilyen diák.
-          </td>
+          <td colspan="5" class="text-center py-4">Nincs ilyen diák.</td>
         </tr>
       <% } %>
     </tbody>

@@ -1,0 +1,82 @@
+<%- include('../../partials/header', { title }) %>
+
+<div class="row justify-content-center">
+  <div class="col-lg-7">
+    <div class="section-heading mb-4">
+      <span class="eyebrow">Új rekord</span>
+      <h1>Jegy felvétele</h1>
+    </div>
+
+    <% if (error) { %>
+      <div class="alert alert-danger"><%= error %></div>
+    <% } %>
+
+    <form class="surface form-card" method="post" action="/crud/jegyek/uj">
+      <label class="form-label" for="student">Diák</label>
+      <select class="form-select mb-3" id="student" name="student" required>
+        <option value="">Válassz diákot</option>
+        <% students.forEach(item => { %>
+          <option
+            value="<%= item._id %>"
+            <%= String(grade.student) === String(item._id) ? 'selected' : '' %>
+          >
+            <%= item.name %> — <%= item.className %>
+          </option>
+        <% }) %>
+      </select>
+
+      <label class="form-label" for="subject">Tantárgy</label>
+      <select class="form-select mb-3" id="subject" name="subject" required>
+        <option value="">Válassz tantárgyat</option>
+        <% subjects.forEach(item => { %>
+          <option
+            value="<%= item._id %>"
+            <%= String(grade.subject) === String(item._id) ? 'selected' : '' %>
+          >
+            <%= item.name %>
+          </option>
+        <% }) %>
+      </select>
+
+      <label class="form-label" for="date">Dátum</label>
+      <input
+        class="form-control mb-3"
+        type="date"
+        id="date"
+        name="date"
+        required
+        value="<%= grade.date || '' %>"
+      >
+
+      <label class="form-label" for="value">Jegy</label>
+      <select class="form-select mb-3" id="value" name="value" required>
+        <% [1, 2, 3, 4, 5].forEach(value => { %>
+          <option
+            value="<%= value %>"
+            <%= String(grade.value) === String(value) ? 'selected' : '' %>
+          >
+            <%= value %>
+          </option>
+        <% }) %>
+      </select>
+
+      <label class="form-label" for="type">Típus</label>
+      <input
+        class="form-control mb-4"
+        id="type"
+        name="type"
+        required
+        minlength="2"
+        maxlength="100"
+        value="<%= grade.type || '' %>"
+      >
+
+      <div class="d-flex gap-2">
+        <button class="btn btn-primary">Mentés</button>
+        <a class="btn btn-outline-secondary" href="/crud/jegyek">Mégse</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<%- include('../../partials/footer') %>
