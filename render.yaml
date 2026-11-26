@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: varosvegi-naplo
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: SESSION_SECRET
+        sync: false
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: AUTHOR_1_NAME
+        sync: false
+      - key: AUTHOR_1_NEPTUN
+        sync: false
+      - key: AUTHOR_2_NAME
+        sync: false
+      - key: AUTHOR_2_NEPTUN
+        sync: false
