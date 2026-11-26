@@ -1,0 +1,114 @@
+<%- include('partials/header', { title }) %>
+
+<section class="hero rounded-4 overflow-hidden">
+  <div class="hero-copy">
+    <span class="eyebrow">Városvégi Gimnázium</span>
+    <h1>
+      A tanév története<br>
+      <span>jegyekben</span>
+    </h1>
+    <p>
+      Ismerd meg a napló adatait: diákok, tantárgyak és a tanév első négy
+      hónapjának osztályzatai egy helyen.
+    </p>
+    <a class="btn btn-primary btn-lg" href="/adatbazis">
+      Adatbázis megnyitása
+      <i class="bi bi-arrow-right"></i>
+    </a>
+  </div>
+
+  <div class="hero-photo">
+    <img
+      src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=85"
+      alt="Diákok egy tanteremben az órán"
+    >
+    <a
+      href="https://unsplash.com/photos/students-in-classroom-with-teacher-presenting-zFSo6bnZJTw"
+      target="_blank"
+      rel="noreferrer"
+    >
+      Fotó: Quilia / Unsplash
+    </a>
+  </div>
+</section>
+
+<section
+  class="row g-3 g-lg-4 my-4 my-lg-5"
+  aria-label="Az adatbázis mérete"
+>
+  <div class="col-12 col-md-4">
+    <div class="stat-card">
+      <span>Diák</span>
+      <strong><%= studentCount.toLocaleString('hu-HU') %></strong>
+    </div>
+  </div>
+
+  <div class="col-12 col-md-4">
+    <div class="stat-card">
+      <span>Tantárgy</span>
+      <strong><%= subjectCount.toLocaleString('hu-HU') %></strong>
+    </div>
+  </div>
+
+  <div class="col-12 col-md-4">
+    <div class="stat-card">
+      <span>Osztályzat</span>
+      <strong><%= gradeCount.toLocaleString('hu-HU') %></strong>
+    </div>
+  </div>
+</section>
+
+<section
+  class="section-heading d-flex justify-content-between
+         align-items-end gap-3 mb-3"
+>
+  <div>
+    <span class="eyebrow">Friss bejegyzések</span>
+    <h2>Legutóbbi jegyek</h2>
+  </div>
+
+  <a class="btn btn-outline-primary" href="/adatbazis?type=jegy">
+    Összes jegy
+    <i class="bi bi-arrow-up-right"></i>
+  </a>
+</section>
+
+<div class="table-responsive surface">
+  <table class="table table-hover align-middle mb-0">
+    <thead>
+      <tr>
+        <th>Dátum</th>
+        <th>Diák</th>
+        <th>Osztály</th>
+        <th>Tantárgy</th>
+        <th>Jegy</th>
+        <th>Típus</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <% latestGrades.forEach(grade => { %>
+        <tr>
+          <td><%= grade.date.toLocaleDateString('hu-HU') %></td>
+          <td>
+            <%= grade.student ? grade.student.name : 'Ismeretlen' %>
+          </td>
+          <td>
+            <%= grade.student ? grade.student.className : '' %>
+          </td>
+          <td>
+            <%= grade.subject ? grade.subject.name : 'Ismeretlen' %>
+          </td>
+          <td>
+            <span class="grade-badge grade-<%= grade.value %>">
+              <%= grade.value %>
+            </span>
+          </td>
+          <td><%= grade.type %></td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</div>
+
+<%- include('partials/footer') %>
