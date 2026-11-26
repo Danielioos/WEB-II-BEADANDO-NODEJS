@@ -1,0 +1,21 @@
+{
+  "name": "varosvegi-naplo",
+  "version": "1.0.0",
+  "description": "Városvégi Gimnázium napló alkalmazása Node.js és MongoDB használatával",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "seed": "node seed.js",
+    "create-admin": "node create-admin.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "connect-mongo": "^5.1.0",
+    "dotenv": "^16.4.7",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "mongoose": "^8.12.1"
+  }
+}
