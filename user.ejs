@@ -1,0 +1,16 @@
+<%- include('partials/header', { title }) %>
+
+<div class="welcome-panel">
+  <span class="eyebrow">Személyes felület</span>
+  <h1>Szia, <%= user.username %>!</h1>
+  <p>
+    Bejelentkezett felhasználóként megtekintheted az oldalra érkezett üzeneteket.
+  </p>
+
+  <a class="btn btn-primary" href="/uzenetek">
+    Üzenetek megnyitása
+    <i class="bi bi-arrow-right"></i>
+  </a>
+</div>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,35 @@
+<%- include('partials/header', { title }) %>
+
+<div class="row justify-content-center">
+  <div class="col-md-7 col-lg-5">
+    <div class="section-heading mb-4">
+      <span class="eyebrow">Üdv újra</span>
+      <h1>Bejelentkezés</h1>
+    </div>
+
+    <form class="surface form-card" method="post" action="/login">
+      <label class="form-label" for="username">Felhasználónév</label>
+      <input
+        class="form-control mb-3"
+        id="username"
+        name="username"
+        required
+        autocomplete="username"
+      >
+
+      <label class="form-label" for="password">Jelszó</label>
+      <input
+        class="form-control mb-4"
+        id="password"
+        name="password"
+        type="password"
+        required
+        autocomplete="current-password"
+      >
+
+      <button class="btn btn-primary w-100">Belépés</button>
+    </form>
+  </div>
+</div>
+
+<%- include('partials/footer') %>
