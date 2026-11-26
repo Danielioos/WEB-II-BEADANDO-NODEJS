@@ -1,0 +1,5 @@
+<nav class="btn-group flex-wrap mb-4" role="group" aria-label="CRUD adatok kiválasztása">
+  <a class="btn <%= typeof activeCrud !== 'undefined' && activeCrud === 'diak' ? 'btn-primary' : 'btn-outline-primary' %>" href="/crud">Diákok</a>
+  <a class="btn <%= typeof activeCrud !== 'undefined' && activeCrud === 'targy' ? 'btn-primary' : 'btn-outline-primary' %>" href="/crud/targyak">Tantárgyak</a>
+  <a class="btn <%= typeof activeCrud !== 'undefined' && activeCrud === 'jegy' ? 'btn-primary' : 'btn-outline-primary' %>" href="/crud/jegyek">Jegyek</a>
+</nav>

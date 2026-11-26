@@ -23,7 +23,7 @@ exports.index = async (req, res) => {
   const pageCount = Math.max(1, Math.ceil(total / pageSize))
   const safePage = Math.min(currentPage, pageCount)
   const rows = await Student.find(query).sort({ sourceId: 1 }).skip((safePage - 1) * pageSize).limit(pageSize).lean()
-  res.render('crud/index', { title: 'Diákok kezelése', rows, search, currentPage: safePage, pageCount })
+  res.render('crud/index', { title: 'Diákok kezelése', rows, search, currentPage: safePage, pageCount, activeCrud: 'diak' })
 }
 
 exports.newForm = (req, res) => {

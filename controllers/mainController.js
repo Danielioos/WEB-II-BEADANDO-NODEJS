@@ -145,9 +145,9 @@ exports.registerGet = (req, res) => {
 }
 
 exports.registerPost = async (req, res) => {
-  const username = typeof req.body.username === 'string' ? req.body.username.trim().toLowerCase() : ''
-  const password = typeof req.body.password === 'string' ? req.body.password : ''
-  const passwordAgain = typeof req.body.passwordAgain === 'string' ? req.body.passwordAgain : ''
+  const username = (req.body.username || '').trim().toLowerCase()
+  const password = req.body.password || ''
+  const passwordAgain = req.body.passwordAgain || ''
 
   if (!/^[a-z0-9._-]{3,30}$/.test(username) || password.length < 8 || password !== passwordAgain) {
     req.session.message = 'Adj meg 3-30 karakteres felhasználónevet, legalább 8 karakteres jelszót, és írd be újra ugyanazt a jelszót.'
@@ -183,10 +183,9 @@ exports.loginGet = (req, res) => {
 }
 
 exports.loginPost = async (req, res) => {
-  const username = typeof req.body.username === 'string' ? req.body.username.trim().toLowerCase() : ''
-  const password = typeof req.body.password === 'string' ? req.body.password : ''
+  const username = (req.body.username || '').trim().toLowerCase()
   const user = await User.findOne({ username })
-  const ok = user && await bcrypt.compare(password, user.password)
+  const ok = user && await bcrypt.compare(req.body.password || '', user.password)
 
   if (!ok) {
     req.session.message = 'Nem sikerült a bejelentkezés. Ellenőrizd az adatokat, majd próbáld újra.'
@@ -200,7 +199,7 @@ exports.loginPost = async (req, res) => {
   req.session.user = { id: user._id, username: user.username, role: user.role }
   req.session.message = 'Sikeres bejelentkezés.'
   req.session.messageType = 'success'
-  res.redirect(user.role === 'admin' ? '/admin' : '/user')
+  res.redirect('/')
 }
 
 exports.logout = (req, res, next) => {
