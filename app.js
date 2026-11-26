@@ -38,8 +38,8 @@ app.use((req, res, next) => {
   res.locals.message = req.session.message || ''
   res.locals.messageType = req.session.messageType || 'success'
   res.locals.authors = [
-    { name: process.env.AUTHOR_1_NAME || 'Gombár Dániel - Dudás Vivien', neptun: process.env.AUTHOR_1_NEPTUN || 'ITCK81 - ' },
-    { name: process.env.AUTHOR_2_NAME || '', neptun: process.env.AUTHOR_2_NEPTUN || '' }
+    { name: process.env.AUTHOR_1_NAME || 'Gombár Dániel', neptun: process.env.AUTHOR_1_NEPTUN || 'ITCK81' },
+    { name: process.env.AUTHOR_2_NAME || 'Dudás Vivien', neptun: process.env.AUTHOR_2_NEPTUN || 'BBSLXC' }
   ].filter(author => author.name)
   delete req.session.message
   delete req.session.messageType
